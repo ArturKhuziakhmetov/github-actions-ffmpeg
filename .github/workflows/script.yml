@@ -38,7 +38,7 @@ jobs:
       remote: ${{ inputs.remote }}
     steps:
       - if: inputs.cache
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           key: bin
           path: ${{ env.path }}
@@ -60,7 +60,7 @@ jobs:
       data2: ${{ inputs.data2 }}
     steps:
       - if: inputs.cache
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           key: bin
           path: ${{ env.path }}

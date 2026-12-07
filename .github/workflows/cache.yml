@@ -102,7 +102,7 @@ jobs:
           source ${{ env.path }}/.venv/bin/activate
           python -m pip list
 
-      - uses: actions/cache/save@v4
+      - uses: actions/cache/save@v6
         with:
           key: bin
           path: ${{ env.path }}
@@ -113,7 +113,7 @@ jobs:
     needs: cache
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/cache/restore@v4
+      - uses: actions/cache/restore@v6
         with:
           key: bin
           path: ${{ env.path }}
